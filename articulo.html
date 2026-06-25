@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artículo BPM - Ingeniería</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/estilos.css">
+    <style>
+        .texto-articulo {
+            color: var(--texto-oscuro);
+            text-align: center;
+            margin-bottom: 2rem;
+            font-style: italic;
+            max-width: 800px;
+        }
+        .img-latex {
+            width: 100%;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            border: 2px solid var(--borde-suave);
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="barra-navegacion">
+        <div class="marca"><a href="index.html">🎀 Multimedia</a></div>
+        <nav>
+            <ul class="enlaces">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="texturas.html">Texturas</a></li>
+                <li><a href="filtro.html">Suavizado</a></li>
+                <li><a href="vaca.html">La Vaca Lola</a></li>
+                <li><a href="extras.html">Extras</a></li>
+                <li><a href="articulo.html">Artículo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="envoltura">
+        <section class="titular-principal">
+            <h1>DESARROLLO DE UNA ARQUITECTURA BPM ADAPTABLE BASADA EN ARCHIVOS JSON</h1>
+            <p>Generación Dinámica de Flujos y Formularios para la Automatización de Trámites Académicos en la UMSA.</p>
+        </section>
+
+        <div class="panel-blanco" style="display: flex; flex-direction: column; align-items: center;">
+            
+            <p class="texto-articulo">Captura del desarrollo realizado en LaTeX:</p>
+            <img src="static/cap_extras/latex.png" alt="Código LaTeX" class="img-latex">
+
+            <a href="static/zip_extras/ARTICULO_BPM.pdf" class="boton-rosa" download style="text-decoration: none; padding: 15px 40px; font-size: 1.2rem;">
+                📄 Descargar Artículo PDF
+            </a>
+
+            <div style="margin-top: 2rem;">
+                <a href="index.html" style="color: var(--texto-claro); text-decoration: none; font-weight: 500;">← Volver al Inicio</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

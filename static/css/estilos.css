@@ -1,0 +1,279 @@
+:root {
+    /* Paleta Femenina - Rosa, Blanco, Tonos Pastel */
+    --fondo-principal: #fdf2f8; /* Rosa muy claro */
+    --fondo-tarjeta: #ffffff;
+    --texto-oscuro: #831843; /* Rosa oscuro casi magenta */
+    --texto-claro: #be185d;
+    --acento-principal: #ec4899; /* Rosa vibrante */
+    --acento-hover: #db2777;
+    --borde-suave: #fbcfe8;
+    
+    --fuente-base: 'Poppins', 'Outfit', sans-serif;
+    --transicion: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-base);
+    background-color: var(--fondo-principal);
+    color: var(--texto-oscuro);
+    line-height: 1.7;
+}
+
+/* Navegación */
+.barra-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background-color: var(--fondo-tarjeta);
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.marca a {
+    color: var(--acento-principal);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.enlaces {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.enlaces a {
+    color: var(--texto-oscuro);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color var(--transicion);
+}
+
+.enlaces a:hover {
+    color: var(--acento-principal);
+}
+
+/* Contenedor */
+.envoltura {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+/* Encabezados */
+.titular-principal {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.titular-principal h1 {
+    font-size: 3.2rem;
+    color: var(--acento-principal);
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(251, 207, 232, 0.5);
+}
+
+.titular-principal p {
+    font-size: 1.1rem;
+    color: var(--texto-claro);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Tarjetas */
+.malla-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.tarjeta-item {
+    background-color: var(--fondo-tarjeta);
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    text-decoration: none;
+    color: var(--texto-oscuro);
+    transition: all var(--transicion);
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(251, 207, 232, 0.6);
+}
+
+.tarjeta-item:hover {
+    transform: translateY(-8px);
+    border-color: var(--acento-principal);
+    box-shadow: 0 15px 35px rgba(236, 72, 153, 0.2);
+}
+
+.icono-tarjeta {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tarjeta-item h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: var(--texto-oscuro);
+}
+
+.tarjeta-item p {
+    color: var(--texto-claro);
+    font-size: 0.95rem;
+}
+
+/* Paneles Interiores */
+.panel-blanco {
+    background-color: var(--fondo-tarjeta);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(251, 207, 232, 0.5);
+}
+
+/* Zona de subida */
+.zona-arrastre {
+    border: 2px dashed var(--acento-principal);
+    border-radius: 15px;
+    padding: 4rem 2rem;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    background-color: var(--fondo-principal);
+    transition: all var(--transicion);
+}
+
+.zona-arrastre:hover {
+    background-color: #fce7f3;
+}
+
+.mensaje-archivo {
+    color: var(--texto-oscuro);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.input-invisible {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.boton-rosa {
+    background-color: var(--acento-principal);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transicion);
+    display: inline-block;
+    font-family: var(--fuente-base);
+}
+
+.boton-rosa:hover {
+    background-color: var(--acento-hover);
+}
+
+/* Resultados */
+.seccion-resultados {
+    margin-top: 2rem;
+}
+
+.seccion-resultados h2 {
+    text-align: center;
+    color: var(--acento-principal);
+    margin-bottom: 1.5rem;
+}
+
+.cuadricula-comparacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .cuadricula-comparacion {
+        grid-template-columns: 1fr;
+    }
+}
+
+.caja-imagen {
+    text-align: center;
+}
+
+.caja-imagen h3 {
+    color: var(--texto-oscuro);
+    margin-bottom: 1rem;
+}
+
+.caja-imagen img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 3px solid var(--borde-suave);
+    box-shadow: 0 5px 15px rgba(236, 72, 153, 0.15);
+}
+
+.cuadro-deteccion {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #fce7f3;
+    border-radius: 15px;
+    border: 1px solid var(--acento-principal);
+    text-align: center;
+}
+
+/* Vaca Lola */
+.contenedor-video {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    background-color: var(--fondo-principal);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed var(--borde-suave);
+    margin: 0 auto;
+}
+
+.icono-play {
+    font-size: 4rem;
+    color: var(--acento-principal);
+    margin-bottom: 1rem;
+}
+
+.letra-cancion {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.letra-cancion h3 {
+    color: var(--acento-principal);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.letra-cancion p {
+    color: var(--texto-oscuro);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}

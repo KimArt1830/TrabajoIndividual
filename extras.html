@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajos en Clase - Extras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/estilos.css">
+    <style>
+        .bloque-ejercicio {
+            border-bottom: 2px dashed var(--borde-suave);
+            padding: 3rem 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .bloque-ejercicio:last-child { 
+            border-bottom: none; 
+        }
+        .bloque-ejercicio h2 {
+            font-size: 1.6rem;
+            color: var(--texto-oscuro);
+            margin-bottom: 1.5rem;
+        }
+        .img-extra {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(236, 72, 153, 0.15);
+            border: 2px solid var(--borde-suave);
+            margin-bottom: 1.5rem;
+        }
+        .galeria-workflow {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            width: 100%;
+            max-width: 650px;
+        }
+        .boton-colab {
+            background-color: #f59e0b;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 0.8rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-bottom: 1rem;
+            transition: 0.3s;
+        }
+        .boton-colab:hover { 
+            background-color: #d97706; 
+        }
+        .boton-rosa {
+            background-color: var(--acento-principal);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .boton-rosa:hover { 
+            background-color: var(--acento-hover); 
+        }
+    </style>
+</head>
+<body>
+    <header class="barra-navegacion">
+        <div class="marca"><a href="index.html">🎀 Multimedia</a></div>
+        <nav>
+            <ul class="enlaces">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="texturas.html">Texturas</a></li>
+                <li><a href="filtro.html">Suavizado</a></li>
+                <li><a href="vaca.html">La Vaca Lola</a></li>
+                <li><a href="extras.html">Extras</a></li>
+                <li><a href="articulo.html">Artículo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="envoltura">
+        <section class="titular-principal">
+            <h1>📚 Trabajos en Clase y Extras</h1>
+            <p>Recopilación organizada de actividades prácticas desarrolladas durante el semestre.</p>
+        </section>
+
+        <div class="panel-blanco">
+
+            <div class="bloque-ejercicio">
+                <h2>1. Edición en Pixlr con mi crush</h2>
+                <img src="static/cap_extras/crush.png" alt="Edición Pixlr" class="img-extra">
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>2. Realizar detección de texturas similar a QGIS</h2>
+                <img src="static/cap_extras/QGIS.png" alt="Detección QGIS" class="img-extra">
+                <a href="static/zip_extras/EJ1DETECCIONDETEXTURAS.zip" class="boton-rosa" download>📥 Descargar Proyecto ZIP</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>3. Realizar la media de puntos almacenados en una BD</h2>
+                <img src="static/cap_extras/MEDIAPUNTOS.png" alt="Media Puntos BD" class="img-extra">
+                <a href="static/zip_extras/EJ2_MEDIADEPUNTOSBD.zip" class="boton-rosa" download>📥 Descargar Proyecto ZIP</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>4. Realizar la vaca lola moderna cantada en versión alternativa</h2>
+                <div style="width: 100%; max-width: 500px; margin-bottom: 1.5rem; border-radius:12px; overflow:hidden;">
+                    <video controls style="width: 100%; display: block; border-radius: 12px;">
+                        <source src="static/cap_extras/videofinal.mp4" type="video/mp4">
+                        Tu navegador no soporta video.
+                    </video>
+                </div>
+                <a href="static/zip_extras/Ej3.zip" class="boton-rosa" download>📥 Descargar Proyecto ZIP</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>5. Workflow del trámite récord académico</h2>
+                <div class="galeria-workflow">
+                    <img src="static/cap_extras/BPMN.png" alt="BPMN" class="img-extra">
+                    <img src="static/cap_extras/TABLAS.png" alt="Tablas" class="img-extra">
+                    <img src="static/cap_extras/1.png" alt="Paso 1" class="img-extra">
+                    <img src="static/cap_extras/2.png" alt="Paso 2" class="img-extra">
+                    <img src="static/cap_extras/3.png" alt="Paso 3" class="img-extra">
+                    <img src="static/cap_extras/4.png" alt="Paso 4" class="img-extra">
+                    <img src="static/cap_extras/5.png" alt="Paso 5" class="img-extra">
+                    <img src="static/cap_extras/6.png" alt="Paso 6" class="img-extra">
+                    <img src="static/cap_extras/7.png" alt="Paso 7" class="img-extra">
+                    <img src="static/cap_extras/8.png" alt="Paso 8" class="img-extra">
+                    <img src="static/cap_extras/9.png" alt="Paso 9" class="img-extra">
+                    <img src="static/cap_extras/10.png" alt="Paso 10" class="img-extra">
+                    <img src="static/cap_extras/12.png" alt="Paso 12" class="img-extra">
+                    <img src="static/cap_extras/11.png" alt="Paso 11" class="img-extra">
+                </div>
+                <br>
+                <a href="static/zip_extras/workflow_record.zip" class="boton-rosa" download>📥 Descargar Proyecto ZIP</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>6. Textura desde la base de datos</h2>
+                <img src="static/cap_extras/TEXTURAS.png" alt="Texturas BD" class="img-extra">
+                <a href="static/zip_extras/Ejercicio5.zip" class="boton-rosa" download>📥 Descargar Proyecto ZIP</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>7. Obtención de bordes mediante Python usando matrices de multiplicación</h2>
+                <img src="static/cap_extras/BORDES.png" alt="Bordes Matrices" class="img-extra">
+                <a href="https://colab.research.google.com/drive/1CtCegXCUyof0UzPEGkWh0_V3smCaG3tz?usp=sharing" target="_blank" class="boton-colab">🚀 Ver en Google Colab</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>8. Añadir rostro de payaso a un personaje cualquiera</h2>
+                <img src="static/cap_extras/PAYASO.png" alt="Efecto Payaso" class="img-extra">
+                <a href="https://colab.research.google.com/drive/1kNLnUz935-4DIxblfenCWcTZoxB5guyT?usp=sharing" target="_blank" class="boton-colab">🚀 Ver en Google Colab</a>
+            </div>
+
+            <div class="bloque-ejercicio">
+                <h2>9. La vaca lola en versión Reggae</h2>
+                <div style="margin-bottom: 1.5rem;">
+                    <audio controls style="width: 100%; min-width: 300px;">
+                        <source src="static/cap_extras/vaca_lola_reggae.mp3" type="audio/mpeg">
+                        Tu navegador no soporta audio.
+                    </audio>
+                </div>
+                <a href="https://colab.research.google.com/drive/11hZ2RvElQl-gljms3XEEamFAR6ljNOTo?usp=sharing" target="_blank" class="boton-colab">🚀 Ver en Google Colab</a>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--texto-claro); text-decoration: none; font-weight: 500;">← Volver al Inicio</a>
+        </div>
+    </main>
+</body>
+</html>
